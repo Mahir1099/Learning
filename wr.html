@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Login Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: linear-gradient(to right, #6a11cb, #2575fc);
+      height: 100vh
+      display: flex;
+      justify-content: center;
+      align-items: center;			
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 123, 255, 0.9); /* Slight transparency for better contrast */
+      color: white;
+      padding: 10px 20px;
+    }
+
+    .logo {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 15px;
+      font-weight: 500;
+    }
+
+    .login-container {
+      max-width: 300px;
+      margin: 100px auto;
+      background: rgba(255, 255, 255, 0.95); /* Semi-transparent for readability */
+      padding: 30px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px #ccc;
+    }
+
+    input, button {
+      width: 100%;
+      margin: 10px 0;
+      padding: 10px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      background: #007bff;
+      color: white;
+      border: none;
+    }
+
+    @media (max-width: 768px) {
+      body {
+        background-attachment: scroll; /* Improves performance on mobile */
+      }
+
+      .login-container {
+        margin: 50px 20px;
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">🌐 MyLogo</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About Us</a>
+      <a href="#">Service</a>
+      <a href="#">Blog</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Login</a>
+    </nav>
+  </header>
+
+  <div class="login-container">
+    <h2>Login</h2>
+    <form action="/login" method="post">
+      <input type="text" name="username" placeholder="Username" required>
+      <input type="password" name="password" placeholder="Password" required>
+      <button type="submit">Log In</button>
+      <div class="button-bar">
+           <lable>
+		<input type="checkbox" checked" name="remember">Remember me
+	   </lable>
+           <span class="psw"><a href="#">forgot password?</a></span>	
+		     </div>
+              </div>
+    </form>
+  </div>
+
+</body>
+</html>
